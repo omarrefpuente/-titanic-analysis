@@ -1,3 +1,8 @@
+---
+output:
+  pdf_document: default
+  html_document: default
+---
 # Análisis Exploratorio de Datos del Titanic (EDA) 🚢
 
 Este repositorio contiene el proyecto colaborativo de **Análisis Exploratorio de Datos (EDA) y Preprocesamiento** aplicado al famoso dataset del Titanic (`train.csv` de Kaggle).

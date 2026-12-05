@@ -32,3 +32,16 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Archivos de datos y datasets
+*.csv
+*.xlsx
+*.parquet
+*.zip
+data/
+
+# Archivos específicos del proyecto a ignorar
+ANALISI\ EDA.ipynb
+README.log
+README.tex
+
