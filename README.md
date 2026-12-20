@@ -1,7 +1,4 @@
----
-output:
-  pdf_document: default
-  html_document: default
+
 ---
 # Análisis Exploratorio de Datos del Titanic (EDA) 🚢
 
